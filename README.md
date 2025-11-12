@@ -29,15 +29,17 @@ pip install -r requirements.txt
 2. Run the application using the following command:
 
 ```
-python src/main.py <path_to_image>
+python src/main.py 
 ```
 
-Replace `<path_to_image>` with the path to your Sudoku image.
+Replace `image_path` with the path to your Sudoku image.
+
+
+## Note
+
+The recognizer is currently not fully functional and requires further improvements.
 
 ## Contributing
 
 If you would like to contribute to this project, feel free to fork the repository and submit a pull request. Any improvements or suggestions are welcome!
 
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for more details.
